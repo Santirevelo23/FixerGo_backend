@@ -38,16 +38,7 @@ app.use(morgan(process.env.NODE_ENV === 'production' ? 'combined' : 'dev'));
 
 // Middleware CORS más específico
 app.use(cors({
-  origin: [
-    'http://localhost:3000',
-    'http://192.168.20.8:3000',
-    'http://192.168.20.8',
-    'http://localhost',
-    'http://127.0.0.1:3000',
-    'http://192.168.20.15:3000',
-    'http://192.168.20.15'
-  ],
-  credentials: true,
+  origin: '*',
   methods: ['GET', 'POST', 'PUT', 'DELETE', 'OPTIONS']
 }));
 
